@@ -1,0 +1,17 @@
+def clean_number_plate_list(item):
+    pattern = r"[A-Z]{2}\s?\d{2}\s?[A-Z]{1,2}\s?\d{4}"
+    match = re.search(pattern, item.upper())
+    if match:
+        return match.group(0).strip()
+    else:
+        return "No Plate Detected"
+
+
+def get_number_plate(cleaned_list):
+    pattern = r"[A-Z]{2}\s?\d{2}\s?[A-Z]\s?\d{4}"  # Indian plate pattern
+    for item in cleaned_list:
+        match = re.search(pattern, item)
+        if match:
+            plate_no = match.group(0).strip()
+            break
+

@@ -1,0 +1,8 @@
+google
+google-genai
+python-dotenv
+requests
+Pillow
+opencv-python
+pyttsx3
+opencv-python
